@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "buscador-de-cnpj"
+name = "iflow-mcp_buscadordecnpj_buscador-de-cnpj"
 version = "0.2.7"
 description = "A MCP server for CNPJ search using buscadordecnpj.com API"
 readme = "README.md"
